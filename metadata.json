@@ -1,0 +1,11 @@
+{
+  "name": "Remix ULTRON AI Assistant",
+  "description": "Real-time voice-to-voice AI companion powered by Gemini Live API with ultra-low latency audio streaming and browser tool execution.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
